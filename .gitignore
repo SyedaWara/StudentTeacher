@@ -1,4 +1,4 @@
-# Visual Studio cache
+# Visual Studio
 .vs/
 *.suo
 *.user
@@ -10,6 +10,14 @@
 [Oo]bj/
 [Ll]og/
 [Tt]emp/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# IIS Express
+.vs/
+iisexpress/
 
 # Others
 *.dbmdl
