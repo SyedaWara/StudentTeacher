@@ -1,0 +1,18 @@
+# Visual Studio cache
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+
+# Others
+*.dbmdl
+*.mdf
+*.ldf
+*.vsidx
